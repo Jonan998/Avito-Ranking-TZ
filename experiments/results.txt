@@ -1,0 +1,31 @@
+check day 2   n= 5958   v6=0.31480733  cat_mix=0.31725027  v7=0.31726411  v8=0.31757639  peers=0.31782394  v9=0.31795535  v10=0.31801318  text=0.31827146  v11=0.31841197  v10_repeat=0.31910760  v12=0.31941350  v13=0.31949361  v14=0.31986197  v15=0.32023932  v16=0.32056397
+dev day 3   n= 5938   v6=0.30899196  cat_mix=0.30878145  v7=0.30893295  v8=0.30947987  peers=0.30951378  v9=0.30976475  v10=0.31002099  text=0.31006489  v11=0.31031940  v10_repeat=0.31102564  v12=0.31123747  v13=0.31141594  v14=0.31205179  v15=0.31236094  v16=0.31259758
+dev day 4   n= 6397   v6=0.31089452  cat_mix=0.30967010  v7=0.30984248  v8=0.31088460  peers=0.31122896  v9=0.31149721  v10=0.31187327  text=0.31198871  v11=0.31221919  v10_repeat=0.31343467  v12=0.31372450  v13=0.31385848  v14=0.31420367  v15=0.31437306  v16=0.31478900
+n=18293   v10=0.31327177
+v6         0.31155133   difference=-0.00172043  paired SE=0.00057066
+cat_mix    0.31185049   difference=-0.00142128  paired SE=0.00034897
+v7         0.31196446   difference=-0.00130731  paired SE=0.00033981
+v8         0.31260812   difference=-0.00066364  paired SE=0.00025106
+peers      0.31282018   difference=-0.00045159  paired SE=0.00016400
+v9         0.31303825   difference=-0.00023352  paired SE=0.00012816
+text       0.31341051   difference=+0.00013874  paired SE=0.00024130
+v11        0.31361948   difference=+0.00034772  paired SE=0.00026088
+v10_repeat 0.31450035   difference=+0.00122859  paired SE=0.00029060
+v12        0.31477010   difference=+0.00149833  paired SE=0.00038303
+v13        0.31490097   difference=+0.00162920  paired SE=0.00038365
+v14        0.31534806   difference=+0.00207629  paired SE=0.00040844
+v15        0.31563055   difference=+0.00235878  paired SE=0.00042806
+v16        0.31595855   difference=+0.00268679  paired SE=0.00044876
+Normalized queries=8913, searches=18293
+v16 vs v6  delta=+0.00440722  query cluster SE=0.00066525  equal-query delta=+0.00223601  wins=3765 losses=3101 ties=11427
+v16 vs v7  delta=+0.00399410  query cluster SE=0.00055069  equal-query delta=+0.00238225  wins=2752 losses=1971 ties=13570
+v16 vs v8  delta=+0.00335043  query cluster SE=0.00052828  equal-query delta=+0.00180558  wins=2505 losses=1817 ties=13971
+v16 vs v9  delta=+0.00292030  query cluster SE=0.00050370  equal-query delta=+0.00154557  wins=2256 losses=1587 ties=14450
+v16 vs v10  delta=+0.00268679  query cluster SE=0.00046661  equal-query delta=+0.00143135  wins=2187 losses=1486 ties=14620
+v16 vs v11  delta=+0.00233907  query cluster SE=0.00039156  equal-query delta=+0.00145338  wins=1541 losses=881 ties=15871
+v16 vs v12  delta=+0.00118845  query cluster SE=0.00027225  equal-query delta=+0.00118748  wins=775 losses=679 ties=16839
+v16 vs v13  delta=+0.00105758  query cluster SE=0.00026872  equal-query delta=+0.00110122  wins=743 losses=668 ties=16882
+v16 vs v14  delta=+0.00061049  query cluster SE=0.00021636  equal-query delta=+0.00061207  wins=386 losses=424 ties=17483
+v16 vs v15  delta=+0.00032800  query cluster SE=0.00014938  equal-query delta=+0.00053679  wins=98 losses=84 ties=18111
+unseen searches=16370 v8=0.30240795 v9=0.30258635 v10=0.30284423 v11=0.30322630 v12=0.30437225 v13=0.30449839 v14=0.30492714 v15=0.30518152 v16=0.30554657
+seen searches=1923 v8=0.39943957 v9=0.40201256 v10=0.40203867 v11=0.40209399 v12=0.40328425 v13=0.40345544 v14=0.40405864 v15=0.40458045 v16=0.40459307

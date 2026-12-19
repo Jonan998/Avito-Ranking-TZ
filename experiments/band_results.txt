@@ -1,0 +1,13 @@
+Day 0 category 5   mixed=257 / 574
+Day 0 category 6   mixed=119 / 299
+Day 0 category 10   mixed=418 / 2542
+Days, searches, eligible, baseline, v16, delta
+2 5958 188 0.32023932 0.32056397 +0.00032464
+Days, searches, eligible, baseline, v16, delta
+3 5938 208 0.31236094 0.31259758 +0.00023664
+4 6397 217 0.31437306 0.31478900 +0.00041594
+Overall NDCG at offsets 0, 0.5, 1, 1.5, 2: [0.31563055 0.31577929 0.31595855 0.31594977 0.31554582]
+Delta +0.00032800   query-cluster SE 0.00014938   equal-query delta +0.00053679
+Wins, losses, ties: 98 84 18111
+Zero to positive, positive to zero: 15 11
+Test eligible: 1096 of 29368 searches, modified scores: 22896
